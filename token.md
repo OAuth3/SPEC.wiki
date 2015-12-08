@@ -1,12 +1,14 @@
-Existing Specifications
+Extending Existing Specifications
 ----------
 
-There are some existing specifications around **JSON WebToken (JWT)** and **OpenID Connect (OIDC)**.
+There are specifications for **JSON WebToken (JWT)** and **OpenID Connect (OIDC)** which are very relevant to OAuth3.
 
 * <https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-32#section-4.1>
 * <https://openid.net/specs/draft-jones-json-web-token-07.html> (prn became sub)
 
-Scenario
+However, the framework that these specifications define needs a practical application.
+
+Scenario (Practical Application)
 --------
 
 Let's say that the app is **ImageUpload.com** and the provider is **DaplieConnect.com**
