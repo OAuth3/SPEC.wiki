@@ -1,5 +1,11 @@
+Existing Specifications
+----------
+
+* <https://tools.ietf.org/html/draft-ietf-oauth-json-web-token-32#section-4.1>
+* <https://openid.net/specs/draft-jones-json-web-token-07.html> (prn became sub)
+
 Scenario
-========
+--------
 
 Let's say that the app is Imgur.com and the provider is DaplieConnect.com
 
