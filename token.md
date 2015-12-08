@@ -11,6 +11,7 @@ However, the framework that these specifications define needs a practical applic
 Scenario (Practical Application)
 --------
 
+### 2nd Party
 Let's say that the app is **ImageUpload.com** and the provider is **DaplieConnect.com**
 
  * **`iss`** - The issuer (iss) is **DaplieConnect.com**
@@ -19,6 +20,48 @@ Let's say that the app is **ImageUpload.com** and the provider is **DaplieConnec
  * **`aud`** - The audience (aud) is **ImageUpload.com**,**sub.ImageUpload.com** (or whomever else )
  * **`typ`** - The type (typ) is 'credentials' if the purpose is login, or it may be something else
  * **`data`** - application-specific data
+
+```javascript
+{ iss: "daplieconnect.com"
+, pub: "<fingerprint of daplieconnect.com>"
+, aud: "imageupload.com"
+, typ: "credentials"
+, sub: "daplieconnect.com"
+, data: null
+}
+```
+
+### 3rd Party
+
+Let's say you want to login with **ImageUpload.com** through **DaplieConnect.com**.
+
+You may login to **DaplieConnect.com** through **Facebook.com**
+
+In this case:
+
+```javascript
+{ iss: "daplieconnect.com"
+, pub: "<fingerprint of daplieconnect.com>"
+, aud: "imageupload.com"
+, typ: "credentials"
+, sub: "facebook.com"
+, data: { /* data from facebook.com */ }
+}
+```
+
+### 1st Party
+
+DaplieConnect uses its own OAuth Client to log into its own OAuth Provider
+
+```javascript
+{ iss: "daplieconnect.com"
+, pub: "<fingerprint of daplieconnect.com>"
+, aud: "daplieconnect.com"
+, typ: "credentials"
+, sub: "daplieconnect.com"
+, data: null
+}
+```
 
 How can a token be used?
 -------
