@@ -1,0 +1,29 @@
+Scenario
+========
+
+Let's say that the app is Imgur.com and the provider is DaplieConnect.com
+
+ * iss - The issuer (iss) is DaplieConnect.com
+ * pub - The fingerprint (pub) of an approved DaplieConnect.com pub/priv keypair
+ * sub - The subject (sub) is either DaplieConnect.com or perhaps a 3rd party such as Facebook.com
+ * aud - The audience (aud) is Imgur.com,sub.imgur.com (or whomever else )
+ * typ - The type (typ) is 'credentials' if the purpose is login, or it may be something else
+ * data - application-specific data
+
+How can a token be used?
+----
+
+* \[iss, aud, pub\] A consumer may trust a token only if it trusts and verifies (iss, aud, pub)
+
+   1. addressed to the audience
+      (normally imgur.com and imgurpartner.com will trust tokens addressed to imgur.com)
+
+   2. signed by the issuer
+      (normally imgur.com and imgurpartner.com will trust tokens signed by facebook.com
+      with a public key that matches the pub fingerprint)
+
+* \[typ, sub\] A consumer may use a token only in accordance with it's attributes (typ, sub)
+
+   1. a 'credentials' token type would be different from a 'purchase' or 'dns' or 'milkshake token'
+
+   2. the subject is type specific
