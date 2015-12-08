@@ -9,17 +9,17 @@ There are some existing specifications around **JSON WebToken (JWT)** and **Open
 Scenario
 --------
 
-Let's say that the app is Imgur.com and the provider is DaplieConnect.com
+Let's say that the app is **ImageUpload.com** and the provider is **DaplieConnect.com**
 
- * **`iss`** - The issuer (iss) is DaplieConnect.com
- * **`pub`** - The fingerprint (pub) of an approved DaplieConnect.com pub/priv keypair
- * **`sub`** - The subject (sub) is either DaplieConnect.com or perhaps a 3rd party such as Facebook.com
- * **`aud`** - The audience (aud) is Imgur.com,sub.imgur.com (or whomever else )
+ * **`iss`** - The issuer (iss) is **DaplieConnect.com**
+ * **`pub`** - The fingerprint (pub) of an approved **DaplieConnect.com** pub/priv keypair
+ * **`sub`** - The subject (sub) is either **DaplieConnect.com** or perhaps a 3rd party such as **Facebook.com**
+ * **`aud`** - The audience (aud) is **ImageUpload.com**,**sub.ImageUpload.com** (or whomever else )
  * **`typ`** - The type (typ) is 'credentials' if the purpose is login, or it may be something else
  * **`data`** - application-specific data
 
 How can a token be used?
-----
+-------
 
 * \[iss, aud, pub\] A consumer may trust a token only if it trusts and verifies (iss, aud, pub)
 
